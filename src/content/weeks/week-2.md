@@ -16,17 +16,17 @@ ready: true
 
 | Subsection | Exercise | Importance | Time |
 | --- | --- | --- | --- |
-| 2 | `LayerNorm` | *** | 15 min |
-| 2 | `Embed` | *** | 10 min |
-| 2 | `PosEmbed` | *** | 15 min |
-| 2 | `apply_causal_mask` | ***** | 15 min |
-| 2 | `Attention` | ***** | 45 min |
-| 2 | `MLP` | **** | 15 min |
-| 2 | `TransformerBlock` | *** | 15 min |
-| 2 | `Unembed` | *** | 10 min |
-| 2 | `DemoTransformer` | *** | 15 min |
-| 3 | write training loop | **** | 20 min |
-| 4 | `sample` | *** | 40 min |
+| 2 | `LayerNorm` | ★★★ | 15 min |
+| 2 | `Embed` | ★★★ | 10 min |
+| 2 | `PosEmbed` | ★★★ | 15 min |
+| 2 | `apply_causal_mask` | ★★★★★ | 15 min |
+| 2 | `Attention` | ★★★★★ | 45 min |
+| 2 | `MLP` | ★★★★ | 15 min |
+| 2 | `TransformerBlock` | ★★★ | 15 min |
+| 2 | `Unembed` | ★★★ | 10 min |
+| 2 | `DemoTransformer` | ★★★ | 15 min |
+| 3 | write training loop | ★★★★ | 20 min |
+| 4 | `sample` | ★★★ | 40 min |
 
 **Note: the training run itself takes extra time, so use a GPU (e.g., Colab)**. If you want some RunPod comute credits to use a different GPU, reach out to me. 
 

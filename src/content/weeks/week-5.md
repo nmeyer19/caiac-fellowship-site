@@ -16,11 +16,11 @@ ready: true
 
 | Subsection | Exercise | Importance | Time |
 | --- | --- | --- | --- |
-| 1 | Set up API keys | **** | 15 min |
-| 2 | Replicate alignment faking | **** | 45 min* |
-| 3 | Build threat models | ***** | 60 min |
-| 3 | Design a specification | ***** | 45 min |
-| 3 | Engineer eval question prompt | ***** | 45 min |
+| 1 | Set up API keys | ★★★★ | 15 min |
+| 2 | Replicate alignment faking | ★★★★ | 45 min* |
+| 3 | Build threat models | ★★★★★ | 60 min |
+| 3 | Design a specification | ★★★★★ | 45 min |
+| 3 | Engineer eval question prompt | ★★★★★ | 45 min |
 
 \* *if you're tight on time, this is the one to spend less time on*
 

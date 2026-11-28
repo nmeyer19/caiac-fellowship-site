@@ -16,15 +16,15 @@ ready: true
  
 | Subsection | Exercise | Importance | Time |
 | --- | --- | --- | --- |
-| 1 | Generate responses for all personas | 3 | 10 min |
-| 1 | Extract response activations | 4 | 15 min |
-| 1 | Extract persona vectors | 4 | 20 min |
-| 1 | Compute cosine similarity matrix | 3 | 5 min |
-| 1 | PCA analysis and Assistant Axis | 5 | 25 min |
-| 2 | Implement `ActivationCapper` | 5 | 25 min |
-| 3 | Extract contrastive trait vectors | 5 | 30 min |
-| 4 | Implement the ActivationSteerer | 4 | 25 min |
-| 4 | Steering experiments (sycophancy) | 5 | 30 min |
+| 1 | Generate responses for all personas | ★★★ | 10 min |
+| 1 | Extract response activations | ★★★★ | 15 min |
+| 1 | Extract persona vectors | ★★★★ | 20 min |
+| 1 | Compute cosine similarity matrix | ★★★ | 5 min |
+| 1 | PCA analysis and Assistant Axis | ★★★★★ | 25 min |
+| 2 | Implement `ActivationCapper` | ★★★★★ | 25 min |
+| 3 | Extract contrastive trait vectors | ★★★★★ | 30 min |
+| 4 | Implement the ActivationSteerer | ★★★★ | 25 min |
+| 4 | Steering experiments (sycophancy) | ★★★★★ | 30 min |
  
 ~3 hours
 

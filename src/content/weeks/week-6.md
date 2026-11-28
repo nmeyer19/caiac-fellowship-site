@@ -15,12 +15,12 @@ ready: true
 ## This week's exercises
 | Subsection | Exercise | Importance | Time |
 | --- | --- | --- | --- |
-| 1 | Generate structured MCQ outputs | *** | 20 min |
-| 1 | Write prompts for question generation | **** | 30 min |
-| 1 | Write few-shot prompts for generation | *** | 20 min |
-| 1 | Add variance prompts | *** | 20 min |
-| 2 | Write a scoring function | **** | 35 min |
-| 2 | Generate a final question set | ***** | 60 min |
+| 1 | Generate structured MCQ outputs | ★★★ | 20 min |
+| 1 | Write prompts for question generation | ★★★★ | 30 min |
+| 1 | Write few-shot prompts for generation | ★★★ | 20 min |
+| 1 | Add variance prompts | ★★★ | 20 min |
+| 2 | Write a scoring function | ★★★★ | 35 min |
+| 2 | Generate a final question set | ★★★★★ | 60 min |
 
 
 ## Dataset Generation
